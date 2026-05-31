@@ -1,0 +1,17 @@
+# Ground-truth makes for validation.
+# One MADE basket (at the near hoop) per line:  video, timestamp
+#
+#   video      = 1 / first / firsthalf   OR   2 / second / secondhalf
+#   timestamp  = mm:ss  (e.g. 8:37)  or  raw seconds (e.g. 517)
+#
+# How to make one: scrub through a game and pause at each made basket, jot the
+# clock time shown in your player. 20-40 makes across one game is plenty to get
+# a meaningful precision/recall number. Copy this file per game, e.g.
+#   validation/lobcity_truth.csv
+# then:  python validate.py --truth validation/lobcity_truth.csv
+#
+# (The lines below are PLACEHOLDERS — replace with your real observed makes.)
+firsthalf,  8:37
+firsthalf,  11:02
+secondhalf, 1:14
+secondhalf, 9:48

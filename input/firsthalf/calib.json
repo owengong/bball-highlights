@@ -1,0 +1,15 @@
+{
+  "rim_center": [295, 285],
+  "rim_half_w": 38,
+  "rim_half_h": 12,
+  "net_top_off": 12,
+  "net_bot_off": 60,
+  "net_top_half_w": 38,
+  "net_bot_half_w": 20,
+  "approach_top_off": -65,
+  "approach_bot_off": 12,
+  "approach_half_w": 80,
+  "below_top_off": 60,
+  "below_bot_off": 120,
+  "below_half_w": 38
+}

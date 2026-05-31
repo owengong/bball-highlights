@@ -1,0 +1,34 @@
+# Python environment (rebuild from requirements.txt — see README)
+venv/
+__pycache__/
+*.pyc
+
+# Model weights (auto-downloaded on first run, ~39MB)
+models/*.pt
+
+# Detection / scan caches
+.cache/
+*.npz
+*.npy
+
+# Input game videos + generated calibration artifacts (your footage, large)
+input/**/*.mp4
+input/**/*.mov
+input/**/*.MOV
+input/**/*.MP4
+input/**/frame.jpg
+input/**/calib_preview.jpg
+
+# Rendered reels
+output/
+
+# Diagnostic / scratch debug scripts (reference dead caches; one contains the
+# original author's home path). Kept locally, excluded from the published repo.
+diagnostics/
+tests/
+
+# Old experiments / scratch (157MB of prior iterations)
+_old/
+
+# macOS
+.DS_Store
